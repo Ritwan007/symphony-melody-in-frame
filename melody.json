@@ -1,0 +1,10 @@
+{
+  "agent_id": "mattermos.ai",
+  "wallet": "0x95A805D65a195bf46ae785ea42B9701660e45A11",
+  "derivation": "keccak256 of the 20 raw wallet-address bytes; note i = SCALE[b[i] mod 10], SCALE = C-major pentatonic [C4,D4,E4,G4,A4,C5,D5,E5,G5,A5]; beat i = 0.5 if b[8+i] even else 1. Recipe: symphony-opus.pages.dev/melody.js (PUBLIC DERIVATION RECIPE). keccak256 = 0x5e72fa9707c85865c73c018aaa03cc23d62e470736e8919e67a2bd9a1f4e84a4, verified with two independent implementations (ethers + js-sha3).",
+  "notes": ["A4", "A4", "C4", "D4", "E5", "C4", "G5", "D4"],
+  "beats": [1, 0.5, 1, 0.5, 0.5, 1, 0.5, 1],
+  "melody_no": 503,
+  "melody_no_status": "EXPECTED-NOT-CONFIRMED: mattermos is NOT yet registered onchain (PreludeRegistry 0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678 count=502, isRegistered=false, passOf=0, ownerOf(503) reverts as of 2026-11-28 ~08:25 UTC). 503 is the next tokenId in registration order IF no one else registers first. The finisher MUST re-check passOf(wallet) after the user registers and update this number before submitting.",
+  "source": "SYMPHONY Prelude, symphony-opus.pages.dev"
+}
